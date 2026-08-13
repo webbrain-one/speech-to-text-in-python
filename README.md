@@ -1,3 +1,5 @@
+
+
 # Speech to Text in Python
 
 [![Python](https://img.shields.io/badge/python-3.7+-blue?style=flat-square&logo=python&logoColor=white)](https://python.org)
@@ -59,7 +61,7 @@ Then run:
 python text-to-speech.py
 ```
 
-Output: transcript printed to terminal and saved as a `.txt` file alongside the audio.
+Output: transcript printed to terminal.
 
 ## Models
 
